@@ -1,8 +1,3 @@
-# ===========================================
-# BLIND ASSISTANCE SYSTEM (YOLOv8 + Speech)
-# Prototype Version (Laptop Camera)
-# ===========================================
-
 from ultralytics import YOLO
 import cv2
 import pyttsx3
