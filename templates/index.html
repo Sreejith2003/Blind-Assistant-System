@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOLO Object Detection</title>
+    <style>
+        body {
+            text-align: center;
+            background-color: #f9f9f9;
+            font-family: Arial, sans-serif;
+        }
+        img {
+            border: 2px solid #333;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        h1 {
+            color: #2b2b2b;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎯 Real-Time Object Detection (YOLO + Flask)</h1>
+    <img src="{{ url_for('video_feed') }}" width="640" height="480">
+</body>
+</html>
